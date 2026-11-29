@@ -36,3 +36,65 @@ body {
     content:"●";
     margin-right: 8px;
 }
+
+.system-info {
+    background-color: #1e293b;
+    color: #f8fafc;
+    padding: 24px 28px;
+    margin: 35px auto;
+    max-width: 760px;
+    border: 1px solid #334155;
+    border-radius: 14px;
+    box-sizing: border-box;
+}
+
+.system-info svg {
+    color: #5eead4;
+    stroke: #5eead4;
+}
+
+#system-os,
+#system-architecture {
+    color: #5eead4;
+    font-weight: 500;
+}
+
+.info-row{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid #334155;
+}
+
+.info-row last-child{
+    border-bottom: none;
+}
+
+.system-info{
+    padding: 20px 28px;
+    margin: 24px auto;
+}
+
+.system-info h2 {
+font-size: 24px;
+text-align: left;
+margin: 0 0 14px;
+}
+
+.system-info .info-row{
+    padding: 10px 0;
+}
+
+.system-info .info-row:last-of-tyope{
+    border-bottom: none;
+}
+
+#cpu-temp,
+#gpu-temp,
+#ram-usage {
+    font-size:32px;
+    font-weight: 500;
+    color: #5eead4;
+    margin: 16px 0;
+}
